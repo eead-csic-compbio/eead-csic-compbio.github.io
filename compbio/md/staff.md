@@ -27,12 +27,15 @@ See some pics of the group: [2025](pics/fotoGrupoJul2025.jpeg), [2024](pics/labo
 -   [Sara Herrera](https://www.linkedin.com/in/sara-herrera-phd-5500711ab) (Dec2024-), [MOMENTUM](https://momentum.csic.es/en/momentum-program/) program, postdoc
 <!-- [Teshome Dagne Mulugeta](https://www.nmbu.no/emp/teshome.mulugeta) (Jan2022-), co-supervised PhD at [NMBU](https://www.nmbu.no/en) -->
 -   [Rubén Sancho Cohen](https://www.linkedin.com/in/ruben-sancho-agronomo)
-    (Jan2014-Sep2018, Feb2026-, [PhD](https://digital.csic.es/handle/10261/174792) co-directed by Pilar Catalán, postdoc)
+    (Jan2014-Sep2018, Feb2026-, [PhD](https://digital.csic.es/handle/10261/174792) co-directed by P Catalán, postdoc)
 -   [Francesc Montardit Tardá](https://www.researchgate.net/profile/Francesc-Montardit-Tarda)
     (Feb2025-, Sept2017-Oct2018, [MSc](http://hdl.handle.net/10261/387927) co-directed by Y Gogorcena, postdoc)
 <!--https://agris.fao.org/agris-search/search.do?recordID=QC2019600125-->    
 -   [Laura Ruiz Torres](https://www.researchgate.net/profile/Laura-Torres-26) (Apr2022-), PhD co-supervised by Antonio Manzaneda at [UJaén](https://www.ujaen.es/en)
--   [Joan Sàrria Álvarez](https://www.linkedin.com/in/joan-s%C3%A0rria-%C3%A1lvarez) (Mar2024-), PhD co-supervised by Ana Casas
+-   [Joan Sàrria Álvarez](https://www.linkedin.com/in/joan-s%C3%A0rria-%C3%A1lvarez) (Mar2024-), PhD co-supervised by AM Casas
+-   [Ahmed Ben-Hamida](https://www.linkedin.com/in/ahmed-ben-hamida-nadezhdin-07aa85180), [IAMZ](https://www.iamz.ciheam.org) MSc co-supervised by R Sancho, AM Casas
+-   [Fatima Zahra Amghar](https://www.linkedin.com/in/fatima-zahra-amghar-410b43285), [IAMZ](https://www.iamz.ciheam.org) MSc co-supervised by F Montardit
+-   Manuel Villa Pérez, undergraduate from [USJ](https://www.usj.es), prácticas
 
 
 ### Previous members / visitors
@@ -41,14 +44,14 @@ See some pics of the group: [2025](pics/fotoGrupoJul2025.jpeg), [2024](pics/labo
 -   Carlos J Ramírez (Mar2026-Jun2026), prácticas [CPIFP Los Enlaces](https://cpilosenlaces.com)
 -   [Irene Puyó Iguaz](https://www.linkedin.com/in/irene-puy%C3%B3-iguaz) (Nov2024-Sep2025), undergraduate from [USJ](https://www.usj.es), prácticas & TFG, [GitHub](https://github.com/IrenePuyo/Assembly-annotation-and-taxonomical-classification-of-a-Bacillus-strain) 
 -   [Javier Esteban Tricas](https://www.linkedin.com/in/javier-esteban-tricas-5ab444245) (May2025-Ago2025), prácticas [UOC](https://www.uoc.edu), [GitHub](https://github.com/JaviETricas/EnsambladorAutonomoCloroplastos)
--   [Hamza Amhal](https://www.linkedin.com/in/hamza-amhal-345b07198) (Oct2024-Jul2025), [IAMZ](https://www.iamz.ciheam.org) [MSc](http://hdl.handle.net/10261/407574) co-supervised by Rubén Sancho, [GitHub](https://github.com/Hamzaamhal09)
+-   [Hamza Amhal](https://www.linkedin.com/in/hamza-amhal-345b07198) (Oct2024-Jul2025), [IAMZ](https://www.iamz.ciheam.org) [MSc](http://hdl.handle.net/10261/407574) co-supervised by R Sancho, [GitHub](https://github.com/Hamzaamhal09)
 -   [Fabián Robledo](https://www.linkedin.com/in/fabian-robledo) (Ene2025), personal del I2SysBio de estancia dentro de proyecto CSIC INFRA24018 [GitHub](https://github.com/rsa-tools/rsat-code/releases/tag/2025-03-26)
 -   [Najla Ksouri](https://orcid.org/0000-0001-8956-2920)
-    (Sept2015-Oct2016 [MSc](https://www.ciheam.org/uploads/attachments/572/3._KSOURI_Full_Thesis.pdf), Apr2018-Jun2023 [PhD](https://digital.csic.es/handle/10261/359577), co-supervised by Yolanda Gogorcena)
+    (Sept2015-Oct2016 [MSc](https://www.ciheam.org/uploads/attachments/572/3._KSOURI_Full_Thesis.pdf), Apr2018-Jun2023 [PhD](https://digital.csic.es/handle/10261/359577), co-supervised by Y Gogorcena)
 -   Íñigo Verón Mansilla (Feb2024-Mar2024), undergraduate from [USJ](https://www.usj.es), [GitHub](https://github.com/iniverman/barley-variant-calling)
 -   Carmen Miravete Bernal (Nov2023-Dic2023), undergraduate from [USJ](https://www.usj.es), [GitHub](https://github.com/carmenmiravete/barley_variant_calling)
 -   [María Ángeles Decena](https://www.researchgate.net/profile/Maria-Angeles-Decena-Rodriguez) (Sep2018-Dec2023,
-    [PhD](https://zaguan.unizar.es/record/135286) co-supervised by Pilar Hernández and Pilar Catalán at [UZaragoza](https://eps.unizar.es))
+    [PhD](https://zaguan.unizar.es/record/135286) co-supervised by P Hernández and P Catalán at [UZaragoza](https://eps.unizar.es))
 -   [Javier Falcó Martí](https://www.linkedin.com/in/javierfalcomarti), intern Master's student at [UZaragoza](http://www.unizar.es) (Jun2023-Jul2023)
 -   Giuliana Morabito, intern student at [UZaragoza](http://www.unizar.es) (Jun2023-Jul2023)
 -   Gonzalo Díaz Elías (Mar2022-Jan2023), undergraduate from [USJ](https://www.usj.es)  
