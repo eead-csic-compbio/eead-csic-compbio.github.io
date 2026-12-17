@@ -17,9 +17,10 @@ title: "Computational & structural biology software"
 
 ### Web resources 
 
-* [RSAT::Plants](http://plants.rsat.eu): server for the analysis of regulatory sequences in plant genomes (available also as Docker container).
+* [RSAT::Plants](http://plants.rsat.eu): server for the analysis of regulatory sequences in plant genomes 
+(requires [registration](https://github.com/eead-csic-compbio/RSAT-Plants-registration), available also as Docker container).
 * [BARLEYMAP](https://barleymap.eead.csic.es): a tool to
-    search the position of genetic markers on barley genomic, physical and POPSEQ maps.
+    search the position of genetic markers on barley genomic, physical and POPSEQ maps and pangenome graphs.
 * [barley_pangenes](https://eead-csic-compbio.github.io/barley_pangenes): clusters of gene models/alleles in a similar genomic location, linked from [BARLEYMAP](https://barleymap.eead.csic.es).
 * [PRUNUSMAP](https://prunusmap.eead.csic.es): a tool to
     search the position of genetic markers and protein on annotated *Prunus* genomes.
@@ -31,6 +32,7 @@ title: "Computational & structural biology software"
     
 ### Source code, binaries and Docker containers
 
+-   [barleygraph](https://github.com/eead-csic-compbio/barleygraph): PHG-based barley pangenome graphs for sequence mapping and haplotype analysis
 -   [plant-scripts](https://github.com/Ensembl/plant-scripts): code examples for interrogating 
 [Ensembl Plants](https://plants.ensembl.org) from your own scripts, masking & annotating repeats and [calling pangenes](https://github.com/Ensembl/plant-scripts/tree/master/pangenes) in plant genomes ([GitHub downloads](https://tooomm.github.io/github-release-stats/?username=ensembl&repository=plant-scripts)).
 -   [GET\_HOMOLOGUES](https://github.com/eead-csic-compbio/get_homologues):
