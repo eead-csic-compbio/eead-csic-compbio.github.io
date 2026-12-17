@@ -14,7 +14,7 @@ title: "Computational & structural biology @EEAD-CSIC"
   </tr>
 </table>
 
-The Computational & Structural Biology Group at [EEAD-CSIC](https://www.eead.csic.es) lies at the intersection of computational and structural biology, genomics and plant breeding. Our main activities are the development of software and databases for the analysis of genomic and agroclimatic data, as well as structural and evolutionary studies of protein families. We collaborate with research groups from EEAD-CSIC, different universities and CSIC hubs [BCB](https://conexion-bcb.csic.es) and [Life](https://lifehub.csic.es). The group is part of the 
+The Computational & Structural Biology Group at [EEAD-CSIC](https://www.eead.csic.es) lies at the intersection of computational and structural biology, genomics and plant breeding. Our main activities are the development of software and databases for the analysis of genomic and agroclimatic data, as well as structural and evolutionary studies of protein families. We collaborate with research groups from EEAD-CSIC, different universities and CSIC hubs [BCB](https://bcbhub.csic.es) and [Life](https://lifehub.csic.es). The group is part of the 
 [INB/ELIXIR ES](https://inb-elixir.es/about-inb/inb-nodes) node and represents CSIC at the 
 [European Partnership of Agriculture of Data](https://agricultureofdata.eu) <!--https://agriculture.ec.europa.eu/media/events/launching-european-partnership-agriculture-data-2025-10-09_en-->.
 Recent projects include 
